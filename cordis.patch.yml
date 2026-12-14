@@ -1,0 +1,3 @@
+- insert:
+    - id: green-black-theme
+      name: '@inhuman/dsh-green-black-ui'
