@@ -32,6 +32,17 @@ window.__ModuleLoader__.load({
       --dsw-alias-button-info-hover:#27984a;
       --dsw-alias-button-primary-fill:#1f7a3c;
       --dsw-alias-button-primary-hover:#27984a;
+
+      /* Action ink. The stock values come from the light palette — a dark
+         neutral for reads and a warm dark amber for writes — which is
+         invisible once the shell surface is black. Each action keeps its
+         identity (neutral vs warm vs amber) and only gains luminance. */
+      --dsw-alias-tool-read:#a8b0a4;
+      --dsw-alias-tool-edit:#ffb454;
+      --dsw-alias-label-context-injection:#e8a33d;
+      --dsw-alias-label-skill:#7aa2ff;
+      --dsw-alias-label-skill-name:#9fc0ff;
+      --dsw-alias-label-reasoning:#8fa98f;
     `;
     const GREEN_BLACK_CSS = `
       /* Black surfaces for the whole shell: sidebar, top/right/bottom panels,
