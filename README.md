@@ -54,4 +54,4 @@ and peers), so a plugin update cannot silently inherit the palette.
 
 ## License
 
-Internal deployment artwork and styling.
+MIT — see [LICENSE](LICENSE).
